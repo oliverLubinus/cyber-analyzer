@@ -1,23 +1,31 @@
-# Cyber-Security Agent
 
-## A Code Analyzer via Semgrep MCP server for Azure and GCP
+# CyberSec Analyzer
 
-![Course Image](assets/cyber.png)
+CyberSec Analyzer is a modern cybersecurity analysis tool that helps you assess Python code and cloud infrastructure for security vulnerabilities. It features a Next.js frontend for user interaction and a Python backend for code analysis, supporting both Azure and GCP environments.
 
-_If you're looking at this in Cursor, please right click on the filename in the Explorer on the left, and select "Open preview", to view it in formatted glory._
+## Features
 
-### Welcome to the Week 3 Days 1 and 2 project..
+- Upload and analyze Python code for security issues
+- View detailed security findings and suggested fixes
+- Infrastructure-as-Code (IaC) analysis for Azure and GCP (Terraform, YAML)
+- Modern, user-friendly web interface (Next.js + React)
+- Extensible backend for custom security checks
 
-Please clone this repo:
+## Project Structure
 
-```bash
-git clone https://github.com/ed-donner/cyber.git
-```
+- `frontend/` — Next.js web app for code upload and results display
+- `cyber/backend/` — Python backend for code analysis and MCP server
+- `terraform/` — Cloud infrastructure templates for Azure and GCP
 
-Then open this as a project in Cursor; then head into the week3 directory and start with guide "day1.part0" - right click and select "Open Preview".
+## Getting Started (example)
 
-#### Keep in mind
+1. Clone the repository.
+2. Install dependencies in both `frontend` and `cyber/backend`.
+3. Build docker image by building the Dockerfile
+4. Ron docker container locally and open the app in the browser to check if its working
+5. Set up a project on your preferred cloud provider
+6. Setup Terraform for your project
+7. Use terraform plan and apply to push it to your project
 
-- Please submit your community_contributions, including links to your repos, in the production repo community_contributions folder
-- Regularly do a git pull to get the latest code
-- Reach out in Udemy or email (ed@edwarddonner.com) if I can help!
+## Reference
+Developed by Ed Donner for his course: https://www.udemy.com/course/generative-and-agentic-ai-in-production
